@@ -1,0 +1,158 @@
+📁 ss/                                    # 🏠 Diretório raiz do projeto
+├── 📄 README.md                          # 📖 Documentação completa do projeto
+├── 📄 setup.sh                           # 🔧 Script de configuração (Linux/Mac)
+├── 📄 proj.txt                           # 📝 Exemplo de texto extraído para testes
+├── 📄 test_plan.txt                      # 🧪 Arquivo de teste para validação
+├── 📄 lesson_plans.db                    # 🗄️ Banco de dados SQLite (backup/duplicata)
+│
+├── 📁 backend/                           # 🐍 Servidor Python (Flask)
+│   ├── 📄 app.py                         # 🚀 Aplicação principal Flask
+│   │                                    #    ├── Configuração do servidor
+│   │                                    #    ├── Modelos de banco de dados
+│   │                                    #    ├── Endpoints da API REST
+│   │                                    #    ├── Extração de texto (PDF/Word)
+│   │                                    #    ├── Geração de PDFs
+│   │                                    #    └── Upload e download de arquivos
+│   │
+│   ├── 📄 config.py                      # ⚙️ Configurações do backend
+│   ├── 📄 init_db.py                     #   ️ Script de inicialização do banco
+│   ├── 📄 requirements.txt               # 📦 Dependências Python
+│   │                                    #    ├── Flask 3.0.0
+│   │                                    #    ├── SQLAlchemy 2.0.43
+│   │                                    #    ├── PyPDF2 3.0.1
+│   │                                    #    ├── python-docx 1.2.0
+│   │                                    #    ├── ReportLab 4.0.7
+│   │                                    #    └── Flask-CORS 4.0.0
+│   │
+│   ├── 📄 lesson_plans.db                # 🗄️ Banco de dados SQLite principal
+│   │
+│   ├── 📁 __pycache__/                   # 🐍 Cache Python (gerado automaticamente)
+│   │
+│   ├── 📁 uploads/                       # 📤 Arquivos enviados pelos usuários
+│   │   ├──    07c2568b-c976-4021-afa6-49889bcbca34_Calculo_de_Trabalho_e_Potencia_em_Situacoes_Cotidianas_com_Aplicacao_de_Formulas.pdf
+│   │   ├──    07de6b3b-dea8-488e-b951-3628296cd4ff_Dia_dos_Pais__Celebrando_o_Pai_Antonio.pdf
+│   │   ├──    272fb8ab-b31d-456c-887e-f01366311ece_GuiaIA.pdf
+│   │   ├──    38e989a4-8846-4cb9-8960-92fb89254104_Dia_dos_Pais__Celebrando_o_Pai_Antonio.pdf
+│   │   ├──    42115c6b-712d-44b8-8c22-5d7f32f45f76_Calculo_de_Trabalho_e_Potencia_em_Situacoes_Cotidianas_com_Aplicacao_de_Formulas.pdf
+│   │   ├──    4e380043-431f-4804-8d08-f2eac7b3cfae_Calculo_de_Trabalho_e_Potencia_em_Situacoes_Cotidianas_com_Aplicacao_de_Formulas.pdf
+│   │   ├──    6d7f4e3e-ebd5-43fd-b807-84bcd2bdd99f_Dia_dos_Pais__Celebrando_o_Pai_Antonio.pdf
+│   │   ├──    7b405c83-2d8a-45b3-b96b-80137849c45f_proposta_pesquisa.pdf
+│   │   ├──    9306100a-3481-42f2-9a87-c0ee7be82cd8_Calculo_de_Trabalho_e_Potencia_em_Situacoes_Cotidianas_com_Aplicacao_de_Formulas.pdf
+│   │   ├──    9fe88e6e-a9b1-4516-ac82-51f6a5d3112f_Calculo_de_Trabalho_e_Potencia_em_Situacoes_Cotidianas_com_Aplicacao_de_Formulas.pdf
+│   │   ├──    b63a7e00-cfa6-44b5-8691-28b67fc89eb5_Calculo_de_Trabalho_e_Potencia_em_Situacoes_Cotidianas_com_Aplicacao_de_Formulas.pdf
+│   │   └──    c22064dd-369a-4858-b074-e2cdf9b2cb86_Dia_dos_Pais__Celebrando_o_Pai_Antonio.pdf
+│   │
+│   └── 📁 generated/                     # 📄 PDFs gerados pelo sistema
+│       ├── 📄 exemplo_processamento.py   # 🧪 Script de exemplo para processamento
+│       ├── 📄 instalar_bat.txt           # 🔧 Script de instalação para Windows
+│       ├──    plano_aula_1_49e80c69.pdf # 📋 Plano de aula gerado #1
+│       ├──    plano_aula_2_3cc87ff0.pdf # 📋 Plano de aula gerado #2
+│       ├── 📄 plano_aula_3_137d282d.pdf # 📋 Plano de aula gerado #3
+│       ├──    plano_aula_4_06514cfa.pdf # 📋 Plano de aula gerado #4
+│       ├──    plano_aula_5_d046d9df.pdf # 📋 Plano de aula gerado #5
+│       ├── 📄 plano_aula_6_332a8891.pdf # 📋 Plano de aula gerado #6
+│       └── 📄 plano_aula_7_8a05dbec.pdf # 📋 Plano de aula gerado #7
+│
+├── 📁 frontend/                          # ⚛️ Aplicação Next.js (React + TypeScript)
+│   ├── 📄 package.json                   # 📦 Configuração e dependências Node.js
+│   │                                    #    ├── Next.js 14.2.32
+│   │                                    #    ├── React 18.2.0
+│   │                                    #    ├── TypeScript 5
+│   │                                    #    ├── Ant Design 5.27.1
+│   │                                    #    └── Axios 1.11.0
+│   │
+│   ├── 📄 package-lock.json              # 🔒 Lock file das dependências
+│   ├── 📄 next.config.js                 # ⚙️ Configuração do Next.js
+│   ├── 📄 next-env.d.ts                  #    Tipos do Next.js
+│   ├── 📄 tsconfig.json                  # ⚙️ Configuração do TypeScript
+│   ├── 📄 test-integration.html          #    Página de teste de integração
+│   │
+│   ├── 📁 node_modules/                  # 📦 Dependências instaladas (gerado automaticamente)
+│   │
+│   └── 📁 src/                           # 📂 Código fonte da aplicação
+│       ├── 📁 app/                       # 📱 Páginas da aplicação (App Router)
+│       │   ├── 📄 layout.tsx             # 🏗️ Layout raiz da aplicação
+│       │   │                            #    ├── Configuração HTML semântico
+│       │   │                            #    ├── Fonte Inter otimizada
+│       │   │                            #    ├── Hydration warning fix
+│       │   │                            #    └── Wrapper <main> para acessibilidade
+│       │   │
+│       │   ├── 📄 page.tsx               # 🏠 Página principal da aplicação
+│       │   │                            #    ├── Integração de componentes
+│       │   │                            #    ├── Gerenciamento de estado
+│       │   │                            #    ├── Fluxo de extração de dados
+│       │   │                            #    └── Coordenação entre upload e formulário
+│       │   │
+│       │   └── 📄 globals.css            #    Estilos globais da aplicação
+│       │
+│       ├── 📁 components/                # 🧩 Componentes React reutilizáveis
+│       │   ├── 📄 FileUpload.tsx         # 📤 Componente de upload de arquivos
+│       │   │                            #    ├── Drag & drop interface
+│       │   │                            #    ├── Validação de tipos de arquivo
+│       │   │                            #    ├── Botão "Extrair do Documento"
+│       │   │                            #    ├── Integração com ExtractionModal
+│       │   │                            #    └── Feedback visual de upload
+│       │   │
+│       │   ├──    LessonPlanForm.tsx     # 📝 Formulário de plano de aula
+│       │   │                            #    ├── Campos de entrada flexíveis
+│       │   │                            #    ├── Validação de formulário
+│       │   │                            #    ├── Preenchimento automático
+│       │   │                            #    ├── Integração com dados extraídos
+│       │   │                            #    └── Interface responsiva
+│       │   │
+│       │   ├──    LessonPlanList.tsx     # 📋 Lista de planos salvos
+│       │   │                            #    ├── Visualização de planos
+│       │   │                            #    ├── Ações de edição/exclusão
+│       │   │                            #    ├── Geração de PDFs
+│       │   │                            #    └── Interface de gerenciamento
+│       │   │
+│       │   └──    ExtractionModal.tsx    # 🔍 Modal de revisão de dados extraídos
+│       │                                #    ├── Exibição de dados extraídos
+│       │                                #    ├── Edição inline de campos
+│       │                                #    ├── Confirmação de dados
+│       │                                #    ├── Feedback de confiança
+│       │                                #    └── Integração com formulário
+│       │
+│       ├── 📁 services/                  # 🔧 Serviços e utilitários
+│       │   ├── 📄 api.ts                 # 🌐 Cliente HTTP para comunicação com backend
+│       │   │                            #    ├── Configuração do Axios
+│       │   │                            #    ├── Endpoints da API
+│       │   │                            #    ├── Tratamento de erros
+│       │   │                            #    └── Interceptors de requisição
+│       │   │
+│       │   ├── 📄 textExtractor.ts       # 🧠 Motor de extração de texto inteligente
+│       │   │                            #    ├── Análise estrutural de PDFs
+│       │   │                            #    ├── Detecção de padrões educacionais
+│       │   │                            #    ├── Extração de campos específicos
+│       │   │                            #    ├── Limpeza e validação de dados
+│       │   │                            #    ├── Correção automática de erros
+│       │   │                            #    ├── Suporte a educação infantil
+│       │   │                            #    ├── Detecção de séries/anos
+│       │   │                            #    ├── Extração de duração
+│       │   │                            #    ├── Limpeza de cabeçalhos repetidos
+│       │   │                            #    ├── Remoção de critérios de avaliação
+│       │   │                            #    └── Sistema de confiança por campo
+│       │   │
+│       │   ├── 📄 testExtractor.ts       # 🧪 Testes básicos do extrator
+│       │   ├── 📄 testImprovedExtractor.ts # 🧪 Testes de melhorias
+│       │   ├── 📄 testFlexibleExtractor.ts # 🧪 Testes de flexibilidade
+│       │   ├── 📄 testInfantilExtractor.ts #    Testes específicos para educação infantil
+│       │   ├──    testFinalExtractor.ts  # 🧪 Testes finais completos
+│       │   └── 📄 testNewExtractor.ts    # 🧪 Testes de novas funcionalidades
+│       │
+│       └── 📁 types/                     # 📝 Definições TypeScript
+│           └── 📄 index.ts               # 🏷️ Interfaces e tipos
+│                                        #    ├── LessonPlan interface
+│                                        #    ├── ExtractedPlan interface
+│                                        #    ├── Confidence interface
+│                                        #    └── API response types
+│
+├── 📁 generated/                         #    PDFs gerados (backup/duplicata)
+│   ├── 📄 plano_aula_3.pdf              # 📋 Plano de aula gerado #3
+│   ├── 📄 plano_aula_4.pdf              # 📋 Plano de aula gerado #4
+│   ├── 📄 plano_aula_5.pdf              # 📋 Plano de aula gerado #5
+│   └── 📄 plano_aula_6.pdf              # 📋 Plano de aula gerado #6
+│
+└── 📁 uploads/                           # 📤 Arquivos de exemplo (backup/duplicata)
+    ├── 📄 Cálculo de Trabalho e Potência em Situações Cotidianas com Aplicação de Fórmulas.pdf
+    └──    Dia dos Pais_ Celebrando o Pai Antonio.pdf
